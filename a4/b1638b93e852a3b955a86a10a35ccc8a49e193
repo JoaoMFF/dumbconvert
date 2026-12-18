@@ -1,0 +1,24 @@
+dumbconvert/app.py
+  s_41fa6c99c3c789::t_cc14c561d19b7c 9641
+  s_41fa6c99c3c789::t_7fc206ab2271d0 9615-9626
+tests/support.py
+  s_41fa6c99c3c789::t_f3e10fb58116ce 42
+tests/test_app.py
+  s_41fa6c99c3c789::t_24715b77cd38fc 2886-2895
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.11",
+  "base_commit_sha": "a4b1638b93e852a3b955a86a10a35ccc8a49e193",
+  "prompts": {},
+  "sessions": {
+    "s_41fa6c99c3c789": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "28ebec01-45a0-41ed-8259-a5cdf82259e4",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "João Filipe <j.filipe@laserhub.com>"
+    }
+  }
+}
